@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Chat Agent",
+  "description": "A responsive chat application that allows users to interact with the Gemini AI. It features a customizable system prompt to tailor the chatbot's personality and response format, including JSON.",
+  "requestFramePermissions": []
+}
